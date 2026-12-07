@@ -18,6 +18,16 @@ export const LAB_AUTHOR_MARK = "*";
 
 export const publications: Publication[] = [
   {
+    authors: ["*J Lee", "S Hwang"],
+    title:
+      "Ramp-Coordinated Emergency Frequency Support by VSC-HVDC and a Supercapacitor E-STATCOM in Low-Inertia AC/DC Hybrid Grids",
+    venue: "Electronics (MDPI)",
+    year: 2026,
+    type: "journal",
+    status: "under review",
+    submitted: "Dec 2026",
+  },
+  {
     authors: ["*J Lee", "J Jang", "M Yoon"],
     title:
       "Energy-Efficient Triangular Frequency Support of Coordinated Wind Turbines and E-STATCOMs: A Closed-Form Approach",
