@@ -19,7 +19,8 @@ export const projects: Project[] = [
     affiliation: "KOREATECH",
   },
   {
-    title: "VSC HVDC control strategy development for renewable energy integration",
+    title: "Development of VSC-HVDC operation strategies for the energy highway",
+    titleKo: "에너지 고속도로를 대비한 전압형 HVDC 운전전략 개발",
     sponsor: "KOREATECH",
     period: "Mar 2026 – Jan 2027",
     affiliation: "KOREATECH",
