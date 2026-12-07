@@ -33,8 +33,8 @@ export const news: NewsItem[] = [
   },
   {
     date: "2026.03.01",
-    title: "Project kick-off: VSC HVDC control strategy development",
-    body: "Sponsored by KOREATECH (Mar 2026 – Jan 2027).",
+    title: "Project kick-off: VSC-HVDC operation strategies for the energy highway",
+    body: "에너지 고속도로를 대비한 전압형 HVDC 운전전략 개발. Sponsored by KOREATECH (Mar 2026 – Jan 2027).",
   },
   {
     date: "2026.03.01",
