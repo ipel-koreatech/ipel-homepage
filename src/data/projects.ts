@@ -26,6 +26,13 @@ export const projects: Project[] = [
     affiliation: "KOREATECH",
   },
   {
+    title: "VSC HVDC control strategy development for renewable energy integration",
+    titleKo: "신재생에너지 수용을 위한 전압형 HVDC 제어 전략 개발",
+    sponsor: "KOREATECH",
+    period: "Mar 2026 – Jan 2027",
+    affiliation: "KOREATECH",
+  },
+  {
     title: "Development of renewable energy integration automation tool for future power system",
     sponsor: "KEPCO Research Institute",
     period: "May 2023 – Nov 2023",
