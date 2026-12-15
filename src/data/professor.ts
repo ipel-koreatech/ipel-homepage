@@ -8,7 +8,9 @@ export const professor = {
   tel: "+82-41-560-1613",
   photo: "/images/professor.jpg",
   // 링크가 준비되면 채워 넣으세요. 예: { label: "Google Scholar", href: "https://scholar.google.com/..." }
-  links: [] as { label: string; href: string }[],
+  links: [
+    { label: "Google Scholar", href: "https://scholar.google.com/citations?user=Fb828aoAAAAJ" },
+  ] as { label: string; href: string }[],
   interests: [
     "Power System Analysis & Control",
     "HVDC & FACTS Modelling",
