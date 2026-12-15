@@ -46,8 +46,8 @@ export const publications: Publication[] = [
   },
   {
     authors: ["*J Lee", "Y Jung", "J Lee", "J Shin", "S Cha", "S Song", "S Min", "J Moon", "K Hur", "J Choi", "G Jang"],
-    title: "AI Applications in South Korean Power System Operation and Renewable Integration",
-    venue: "IEEE Power & Energy Society Magazine",
+    title: "South Korean Power System Operation and Renewable Integration: Using Artificial Intelligence Applications",
+    venue: "IEEE Power and Energy Magazine",
     year: 2024,
     type: "journal",
   },
@@ -108,7 +108,7 @@ export const publications: Publication[] = [
     type: "journal",
   },
   {
-    authors: ["S Jung", "*J Lee", "M Yoon", "G Jang"],
+    authors: ["S Jeong", "*J Lee", "M Yoon", "G Jang"],
     title: "Energy Storage System Event-Driven Frequency Control Using Neural Networks to Comply with Frequency Grid Code",
     venue: "Energies",
     year: 2020,
@@ -123,7 +123,7 @@ export const publications: Publication[] = [
   },
   {
     authors: ["S Song", "J Kim", "*J Lee", "G Jang"],
-    title: "AC Transmission Emulation Control Strategies for the BTB HVDC System in Metropolitan Area of Seoul",
+    title: "AC Transmission Emulation Control Strategies for the BTB VSC HVDC System in the Metropolitan Area of Seoul",
     venue: "Energies",
     year: 2017,
     type: "journal",
@@ -143,6 +143,34 @@ export const publications: Publication[] = [
     title: "드룹 계수 변화에 따른 MMC-MTDC 소신호 안정도 분석",
     venue: "대한전기학회 전력기술부문회 추계학술대회",
     year: 2026,
+    type: "conference",
+  },
+  {
+    authors: ["S Jeong", "*J Lee", "G Jang"],
+    title: "A Novel VSC HVDC Frequency Control Strategy Based on Neural Network Power Estimation Using ROCOF",
+    venue: "IFAC-PapersOnLine",
+    year: 2019,
+    type: "conference",
+  },
+  {
+    authors: ["Z Zhang", "*J Lee", "C Han", "S Jeong", "G Jang"],
+    title: "An Advance Index to Evaluate the Stability of MMC-HVDC and Offshore Wind Power Generation",
+    venue: "IEEE International Conference on Advanced Power System Automation and Protection (APAP)",
+    year: 2019,
+    type: "conference",
+  },
+  {
+    authors: ["Z Zhang", "*J Lee", "G Jang"],
+    title: "A Study on the Impact of Capacitor Time Constant of MMC-HVDC for System Stability",
+    venue: "대한전기학회 학술대회",
+    year: 2019,
+    type: "conference",
+  },
+  {
+    authors: ["*J Lee", "S Jung", "G Jang"],
+    title: "HVDC Grid Support Capability in Jeju Grid",
+    venue: "AFORE",
+    year: 2018,
     type: "conference",
   },
 ];
